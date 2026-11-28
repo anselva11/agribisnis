@@ -1,4 +1,5 @@
 import { BusinessDivision } from '../types';
+import foodImg from '../assets/Food.png';
 
 export const BUSINESS_DIVISIONS: BusinessDivision[] = [
   {
@@ -28,7 +29,7 @@ export const BUSINESS_DIVISIONS: BusinessDivision[] = [
       'Controlled fluid-bed desiccation and granulatory classification',
       'Continuous batch consistency and sensory standardization'
     ],
-    image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80',
+    image: foodImg,
     targetIndustries: ['Multinational Beverage Manufacturers', 'Commercial Bakeries & Confectioneries', 'Plant-Based Dairy Producers', 'Sauce & Seasoning Compounders']
   },
   {
