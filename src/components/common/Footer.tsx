@@ -204,7 +204,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenInquire }) => 
                 <MapPin className="w-4 h-4 text-gold shrink-0 mt-0.5" />
                 <div>
                   <span className="font-semibold text-white block">Corporate Headquarters</span>
-                  <span className="text-ivory/70">[Office Address Placeholder, Jakarta, Indonesia]</span>
+                  <span className="text-ivory/80">Kabupaten Subang, Jawa Barat, Indonesia</span>
                 </div>
               </div>
 
@@ -212,7 +212,9 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenInquire }) => 
                 <Mail className="w-4 h-4 text-gold shrink-0 mt-0.5" />
                 <div>
                   <span className="font-semibold text-white block">Business Inquiries</span>
-                  <span className="text-ivory/70">[Business Inquiry Email Placeholder]</span>
+                  <a href="mailto:agrinusaindonesia@gmail.com" className="text-ivory/80 hover:text-gold transition-colors">
+                    agrinusaindonesia@gmail.com
+                  </a>
                 </div>
               </div>
 
@@ -220,7 +222,9 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenInquire }) => 
                 <Phone className="w-4 h-4 text-gold shrink-0 mt-0.5" />
                 <div>
                   <span className="font-semibold text-white block">Corporate Telephone</span>
-                  <span className="text-ivory/70">[Corporate Contact Placeholder]</span>
+                  <a href="tel:+6281805886644" className="text-ivory/80 hover:text-gold transition-colors">
+                    0818 0588 6644 (+62 818-0588-6644)
+                  </a>
                 </div>
               </div>
 

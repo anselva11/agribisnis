@@ -102,10 +102,10 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                       Corporate Headquarters
                     </span>
                     <span className="text-sm text-charcoal font-medium block">
-                      [Office Address Placeholder]
+                      Kabupaten Subang, Jawa Barat
                     </span>
                     <span className="text-xs text-charcoal-muted">
-                      Jakarta, Indonesia
+                      Indonesia
                     </span>
                   </div>
                 </div>
@@ -117,7 +117,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                       Agro-Processing & Manufacturing Facilities
                     </span>
                     <span className="text-sm text-charcoal font-medium block">
-                      [Operational Facilities Location Placeholder]
+                      Kabupaten Subang, Jawa Barat
                     </span>
                     <span className="text-xs text-charcoal-muted">
                       Republic of Indonesia
@@ -131,9 +131,9 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                     <span className="text-xs uppercase tracking-wider font-semibold text-forest block mb-1">
                       Commercial & Business Inquiries
                     </span>
-                    <span className="text-sm font-mono text-charcoal font-medium block">
-                      [Business Inquiry Email Placeholder]
-                    </span>
+                    <a href="mailto:agrinusaindonesia@gmail.com" className="text-sm font-mono text-forest hover:text-gold-dark font-medium block">
+                      agrinusaindonesia@gmail.com
+                    </a>
                     <span className="text-xs text-charcoal-muted">
                       Direct channel for B2B RFQs and specification sheets
                     </span>
@@ -146,9 +146,9 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                     <span className="text-xs uppercase tracking-wider font-semibold text-forest block mb-1">
                       Corporate Telephone
                     </span>
-                    <span className="text-sm font-mono text-charcoal font-medium block">
-                      [Corporate Contact Information Placeholder]
-                    </span>
+                    <a href="tel:+6281805886644" className="text-sm font-mono text-forest hover:text-gold-dark font-medium block">
+                      0818 0588 6644 (+62 818-0588-6644)
+                    </a>
                     <span className="text-xs text-charcoal-muted">
                       Monday – Friday, 08:30 – 17:30 (WIB / UTC+7)
                     </span>

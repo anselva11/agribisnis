@@ -67,13 +67,13 @@ export const Header: React.FC<HeaderProps> = ({
               <span>International Trade Corridors</span>
             </button>
             <span className="text-ivory/30">|</span>
-            <button 
-              onClick={() => handleNavClick('contact')} 
+            <a 
+              href="mailto:agrinusaindonesia@gmail.com"
               className="hover:text-gold transition-colors flex items-center gap-1.5"
             >
               <Mail className="w-3.5 h-3.5 text-gold" />
-              <span>Commercial Desk</span>
-            </button>
+              <span>agrinusaindonesia@gmail.com</span>
+            </a>
             <span className="text-ivory/30">|</span>
             <span className="text-gold-light/90 font-mono text-[10px]">EN</span>
           </div>
