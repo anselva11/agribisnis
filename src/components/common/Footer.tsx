@@ -94,6 +94,15 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenInquire }) => 
               </li>
               <li>
                 <button 
+                  onClick={() => handleLink('organization')} 
+                  className="text-ivory/80 hover:text-gold transition-colors flex items-center gap-1.5"
+                >
+                  <ChevronRight className="w-3 h-3 text-gold/60" />
+                  <span>Organization Structure</span>
+                </button>
+              </li>
+              <li>
+                <button 
                   onClick={() => handleLink('business')} 
                   className="text-ivory/80 hover:text-gold transition-colors flex items-center gap-1.5"
                 >

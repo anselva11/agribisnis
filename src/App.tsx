@@ -5,6 +5,7 @@ import { Footer } from './components/common/Footer';
 import { InquireModal } from './components/common/InquireModal';
 import { HomePage } from './pages/HomePage';
 import { AboutPage } from './pages/AboutPage';
+import { OrganizationPage } from './pages/OrganizationPage';
 import { BusinessPage } from './pages/BusinessPage';
 import { ProductsPage } from './pages/ProductsPage';
 import { ManufacturingPage } from './pages/ManufacturingPage';
@@ -25,7 +26,7 @@ export function App() {
     const handleHashChange = () => {
       const hash = window.location.hash.replace('#', '') as PageId;
       const validPages: PageId[] = [
-        'home', 'about', 'business', 'products', 
+        'home', 'about', 'organization', 'business', 'products', 
         'manufacturing', 'sustainability', 'markets', 'news', 'contact'
       ];
       if (validPages.includes(hash)) {
@@ -83,6 +84,12 @@ export function App() {
         )}
         {currentPage === 'about' && (
           <AboutPage
+            onNavigate={handleNavigate}
+            onOpenInquire={handleOpenGeneralInquire}
+          />
+        )}
+        {currentPage === 'organization' && (
+          <OrganizationPage
             onNavigate={handleNavigate}
             onOpenInquire={handleOpenGeneralInquire}
           />

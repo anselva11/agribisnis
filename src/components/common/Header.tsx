@@ -28,6 +28,7 @@ export const Header: React.FC<HeaderProps> = ({
   const navItems: { id: PageId; label: string }[] = [
     { id: 'home', label: 'Home' },
     { id: 'about', label: 'About Us' },
+    { id: 'organization', label: 'Organization' },
     { id: 'business', label: 'Our Business' },
     { id: 'products', label: 'Products' },
     { id: 'manufacturing', label: 'Manufacturing' },
@@ -100,7 +101,7 @@ export const Header: React.FC<HeaderProps> = ({
           </div>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-5 xl:gap-7 text-[12px] uppercase tracking-[0.1em] font-semibold text-charcoal">
+          <nav className="hidden lg:flex items-center gap-3.5 xl:gap-5 2xl:gap-6 text-[11px] xl:text-[12px] uppercase tracking-[0.08em] font-semibold text-charcoal">
             {navItems.map((item) => {
               const isActive = currentPage === item.id;
               return (
